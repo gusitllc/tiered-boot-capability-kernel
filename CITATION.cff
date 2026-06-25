@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Tiered-Boot Capability Kernel for an AI-Agent Platform: A Technical Defensive Publication"
+abstract: >-
+  A technical defensive publication describing a microkernel-style boot assembler
+  for large modular AI-agent platforms. A single uniform module-lifecycle contract
+  is used identically across all modules — operating-system services, the AI-inference
+  runtime, and business domains alike. At boot the assembler computes a topological
+  ordering from declared required/optional dependencies and fails fast when any
+  required dependency is unmet. Modules load in numbered capability tiers such that
+  the first tier (Tier 0) instantiates a kernel that exposes an aggregated platform
+  health endpoint and is fully operable and manageable while no AI-inference runtime
+  and no business-domain module is loaded; the AI runtime is its own distinct tier
+  (Tier 2) gated above OS/policy services (Tier 1) and below optional business
+  domains (Tier 3). A later-tier module that fails its declared dependency is isolated
+  without preventing lower tiers from remaining operable and health-reporting. The
+  document is published to establish dated, citable prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-06-25"
+license: AGPL-3.0-or-later
+keywords:
+  - defensive-publication
+  - prior-art
+  - ai-agents
+  - microkernel
+  - boot-architecture
+  - topological-sort
+  - fail-fast
+  - capability-tiers

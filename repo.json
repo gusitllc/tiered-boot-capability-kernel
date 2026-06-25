@@ -1,0 +1,16 @@
+{
+  "name": "tiered-boot-capability-kernel",
+  "description": "Defensive publication: tiered-boot microkernel assembler for AI-agent platforms — Tier-0 operable before any AI loads.",
+  "topics": [
+    "defensive-publication",
+    "prior-art",
+    "ai-agents",
+    "microkernel",
+    "boot-architecture",
+    "dependency-injection",
+    "topological-sort",
+    "fail-fast"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

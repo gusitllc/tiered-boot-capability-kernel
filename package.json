@@ -1,0 +1,12 @@
+{
+  "name": "tiered-boot-capability-kernel",
+  "version": "1.0.0",
+  "description": "Defensive publication: clean-room reference for a tiered-boot microkernel assembler for AI-agent platforms.",
+  "type": "commonjs",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC, Florida, USA)",
+  "scripts": {
+    "demo": "node src/demo.js"
+  }
+}
